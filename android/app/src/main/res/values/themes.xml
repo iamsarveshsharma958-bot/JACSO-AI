@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.JacsoAI" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="android:windowBackground">@color/jacso_bg</item>
+        <item name="android:statusBarColor">@color/jacso_bg</item>
+        <item name="android:navigationBarColor">@color/jacso_bg</item>
+        <item name="colorPrimary">@color/jacso_violet</item>
+        <item name="colorSecondary">@color/jacso_cyan</item>
+    </style>
+
+    <style name="Theme.JacsoAI.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/jacso_bg</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/jacso_splash_logo</item>
+        <item name="postSplashScreenTheme">@style/Theme.JacsoAI</item>
+    </style>
+</resources>

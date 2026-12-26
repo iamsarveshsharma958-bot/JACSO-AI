@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="jacso_bg">#060812</color>
+    <color name="jacso_surface">#0D1224</color>
+    <color name="jacso_violet">#7C3AED</color>
+    <color name="jacso_indigo">#4F46E5</color>
+    <color name="jacso_cyan">#06B6D4</color>
+    <color name="jacso_text_primary">#F8FAFC</color>
+    <color name="jacso_text_muted">#94A3B8</color>
+    <color name="jacso_border">#1E293B</color>
+</resources>

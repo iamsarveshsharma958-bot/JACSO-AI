@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <linearGradient id="jacsoGrad" x1="16" y1="28" x2="112" y2="104" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8B5CF6" />
+      <stop offset="50%" stop-color="#4F46E5" />
+      <stop offset="100%" stop-color="#06B6D4" />
+    </linearGradient>
+    <linearGradient id="facetLight" x1="64" y1="28" x2="64" y2="104" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#C4B5FD" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0.9" />
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="28" fill="#060812" />
+  <polygon points="40,34 88,34 104,58 64,102 24,58" fill="url(#jacsoGrad)" />
+  <polygon points="40,34 64,34 52,58 24,58" fill="#A855F7" fill-opacity="0.45" />
+  <polygon points="64,34 88,34 104,58 76,58" fill="#22D3EE" fill-opacity="0.55" />
+  <polygon points="52,58 76,58 64,102" fill="url(#facetLight)" fill-opacity="0.5" />
+  <line x1="24" y1="58" x2="104" y2="58" stroke="#E0E7FF" stroke-opacity="0.35" stroke-width="1.5" />
+</svg>

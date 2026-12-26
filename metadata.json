@@ -1,0 +1,8 @@
+{
+  "name": "JACSO AI",
+  "description": "JACSO AI is a mobile-first bilingual AI assistant powered by Gemini with real-time streaming responses, conversation history, and English and Hindi support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

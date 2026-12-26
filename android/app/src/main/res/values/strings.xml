@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">JACSO AI</string>
+    <string name="offline_title">No Internet Connection</string>
+    <string name="offline_message">JACSO AI needs an active Wi-Fi or mobile data connection to connect securely. Please check your internet and tap Retry.</string>
+    <string name="retry">Retry</string>
+    <string name="exit_confirm">Press back again to exit JACSO AI</string>
+    <string name="mic_permission_needed">Microphone permission is required for Voice Mode.</string>
+    <string name="download_started">Downloading file…</string>
+    <string name="download_saved">Saved to Downloads folder</string>
+    <string name="download_failed">Unable to download this file.</string>
+    <string name="choose_source">Upload from Gallery, Files, or Camera</string>
+</resources>

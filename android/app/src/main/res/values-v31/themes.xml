@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.JacsoAI.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/jacso_bg</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/jacso_splash_logo</item>
+        <item name="postSplashScreenTheme">@style/Theme.JacsoAI</item>
+    </style>
+</resources>

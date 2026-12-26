@@ -1,0 +1,118 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    color-scheme: light;
+    --font-sans: 'Plus Jakarta Sans', 'Noto Sans Devanagari', system-ui, -apple-system, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  }
+
+  html.dark {
+    color-scheme: dark;
+  }
+
+  html,
+  body,
+  #root {
+    height: 100%;
+    max-width: 100vw;
+    overflow-x: hidden;
+    font-family: var(--font-sans);
+    overscroll-behavior-y: none;
+  }
+
+  code,
+  pre,
+  kbd {
+    font-family: var(--font-mono);
+  }
+}
+
+/* Subtle dual-theme scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(100, 116, 139, 0.28);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(100, 116, 139, 0.45);
+}
+
+/* Thinking indicator dot wave */
+@keyframes jacso-dot-pulse {
+  0%, 80%, 100% {
+    opacity: 0.3;
+    transform: translateY(0) scale(0.85);
+  }
+  40% {
+    opacity: 1;
+    transform: translateY(-3px) scale(1);
+  }
+}
+
+.jacso-dot-1 {
+  animation: jacso-dot-pulse 1.2s cubic-bezier(0.16, 1, 0.3, 1) infinite;
+}
+
+.jacso-dot-2 {
+  animation: jacso-dot-pulse 1.2s cubic-bezier(0.16, 1, 0.3, 1) 0.16s infinite;
+}
+
+.jacso-dot-3 {
+  animation: jacso-dot-pulse 1.2s cubic-bezier(0.16, 1, 0.3, 1) 0.32s infinite;
+}
+
+@keyframes jacso-caret-blink {
+  0%, 49% {
+    opacity: 1;
+  }
+  50%, 100% {
+    opacity: 0.2;
+  }
+}
+
+.jacso-caret {
+  animation: jacso-caret-blink 0.9s ease-in-out infinite;
+}
+
+/* Voice orb subtle breathing ring */
+@keyframes jacso-voice-ring {
+  0% {
+    transform: scale(0.95);
+    opacity: 0.55;
+  }
+  70% {
+    transform: scale(1.18);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1.18);
+    opacity: 0;
+  }
+}
+
+.jacso-voice-ring {
+  animation: jacso-voice-ring 1.8s cubic-bezier(0.16, 1, 0.3, 1) infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .jacso-dot-1,
+  .jacso-dot-2,
+  .jacso-dot-3,
+  .jacso-caret,
+  .jacso-voice-ring {
+    animation: none;
+    opacity: 0.85;
+  }
+}
